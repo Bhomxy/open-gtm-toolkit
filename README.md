@@ -6,11 +6,17 @@ A beginner-friendly project for learning how to turn go-to-market strategy into 
 
 GTM beginners can learn the terminology without understanding how to translate it into data, rules and decisions. This project provides a small reproducible example that runs locally without paid APIs, credentials or external services.
 
-## Browser workspace (v0.2)
+## Browser workspace (v0.3)
 
 Download or clone this repository, then open `web/index.html` in your browser. No server or installation is required. Define an ICP, adjust weights, upload a company CSV, view ranked results and export them. The default fictional demo is loaded automatically. All processing is local to your browser.
 
 Run the browser scoring engine's automated tests with `node web/engine.test.js` (Node.js required). The Python CLI remains supported and uses its original fixed rule set. The browser interface itself still needs manual cross-browser testing.
+
+## Research Studio
+
+Open `web/suite.html` to create evidence-grounded research, ICP and outreach prompts; merge supplied evidence into company records; and prepare offline outreach drafts. An optional localhost Claude API bridge is provided. It requires separately billed API credentials and a model ID. No live web research or automated sending is included.
+
+See [setup and deployment](docs/setup.md), [automation workflow](workflows/README.md), and [maintainer application notes](docs/claude-application.md).
 
 ## Quick start
 
@@ -52,3 +58,7 @@ Early prototype, developed with AI assistance. The sample data are synthetic; no
 ## License
 
 MIT. See `LICENSE`.
+
+### Version 0.3 validation
+
+Ten new research engine tests passed in a JavaScript runtime. The Claude API bridge, browser interactions, n8n import and deployment require environment-specific verification. No external API or production deployment is claimed.

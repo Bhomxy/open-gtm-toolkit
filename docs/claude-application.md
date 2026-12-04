@@ -1,0 +1,5 @@
+# Maintainer application preparation
+
+Draft for review: I am developing Open GTM Engineering Toolkit, an MIT-licensed learning project for translating go-to-market strategy into reproducible workflows. The current prototype provides configurable lead scoring, company-level evidence enrichment, research and outreach prompt generation, and an optional Claude API adapter. It uses fictional examples and requires human review. I would use Claude to improve tests, documentation, evidence handling, accessibility and security, and to evaluate the research workflow responsibly.
+
+This repository was built with AI assistance. The maintainer should personally review and run it before describing their own technical work. No adoption, users, downloads or external contributions have been verified. Work on this repository is distinct from contributions to other projects. Check current official programme eligibility before applying; a new repository alone is not evidence of eligibility. A Claude subscription is not API credit.

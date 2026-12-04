@@ -1,0 +1,46 @@
+{
+  "name": "GTM Toolkit - fictional scoring demo",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "a9bac5c0-b617-4fab-9ec3-b33c111fe001",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const companies=[{company:'Example Alpha',industry:'saas',employees:45,region:'Nigeria',signal:'hiring'},{company:'Example Beta',industry:'retail',employees:100,region:'Ghana',signal:'none'}];\nreturn companies.map(c=>{const score=(['saas','software','it services'].includes(c.industry)?30:0)+(c.employees>=10&&c.employees<=200?30:0)+(['Nigeria','Ghana','United Kingdom'].includes(c.region)?20:0)+(['hiring','funding','expansion'].includes(c.signal)?20:0);return {json:{...c,score,priority:score>=80?'High':score>=50?'Medium':'Low'}}}).sort((a,b)=>b.json.score-a.json.score);"
+      },
+      "id": "a9bac5c0-b617-4fab-9ec3-b33c111fe002",
+      "name": "Score fictional companies",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Score fictional companies",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
