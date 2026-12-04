@@ -6,6 +6,12 @@ A beginner-friendly project for learning how to turn go-to-market strategy into 
 
 GTM beginners can learn the terminology without understanding how to translate it into data, rules and decisions. This project provides a small reproducible example that runs locally without paid APIs, credentials or external services.
 
+## Browser workspace (v0.2)
+
+Download or clone this repository, then open `web/index.html` in your browser. No server or installation is required. Define an ICP, adjust weights, upload a company CSV, view ranked results and export them. The default fictional demo is loaded automatically. All processing is local to your browser.
+
+Run the browser scoring engine's automated tests with `node web/engine.test.js` (Node.js required). The Python CLI remains supported and uses its original fixed rule set. The browser interface itself still needs manual cross-browser testing.
+
 ## Quick start
 
 Requires Python 3.9+; no third-party packages are needed. From the repository root:
@@ -19,6 +25,7 @@ The input contains five fictional companies. The output ranks them by fit and in
 
 ## Repository contents
 
+- `web/` — browser dashboard, configurable scoring engine and automated engine tests.
 - `lead_score.py` — CSV scoring and ranking tool.
 - `examples/` — fictional input and reproducible output.
 - `tests/` — automated tests.
@@ -30,7 +37,7 @@ The input contains five fictional companies. The output ranks them by fit and in
 
 - [x] Build and test a local scoring prototype.
 - [ ] Validate scoring criteria with an actual business use case.
-- [ ] Add configurable ICP rules and additional tests.
+- [x] Add configurable ICP rules and additional scoring engine tests in the browser workspace.
 - [ ] Document a consent-aware CRM or n8n integration.
 - [ ] Evaluate AI-assisted company research with citations and human review.
 

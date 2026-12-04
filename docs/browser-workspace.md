@@ -1,0 +1,3 @@
+# Browser workspace
+
+Open `web/index.html` after downloading the repository. Load the fictional demo first. Adjust industries, regions, employee range and signals, with four weights totalling 100. Import company-level CSV data only if authorised. Rank companies, review the explanations, and export results. The dashboard processes data locally without external calls. The original Python CLI has fixed default rules; the browser adds custom rules. The sample data and scores are illustrative. No AI API, live enrichment or outreach automation is implemented yet. The scoring engine has ten automated tests; manual UI testing across browsers remains outstanding.
