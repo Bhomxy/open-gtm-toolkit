@@ -1,0 +1,6 @@
+company,industry,employees,region,signal,score,priority,score_reasons
+Example Alpha,saas,45,Nigeria,hiring,100,high,industry +30; company size +30; region +20; buying signal +20
+Example Gamma,software,500,United Kingdom,expansion,70,medium,industry +30; region +20; buying signal +20
+Example Delta,it services,20,Canada,none,60,medium,industry +30; company size +30
+Example Beta,retail,100,Ghana,none,50,medium,company size +30; region +20
+Example Epsilon,manufacturing,,Canada,none,0,low,no matching criteria
